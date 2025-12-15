@@ -29,7 +29,7 @@ function Contact() {
 
         {/* LinkedIn */}
         <a
-          href="https://www.linkedin.com/in/yourprofile"
+          href="https://www.linkedin.com/in/aiswaryas05/"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 text-xl text-gray-800 hover:text-indigo-600 transition"
